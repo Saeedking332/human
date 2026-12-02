@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131a">
+  <meta name="description" content="هيومان — مساحة تبدأ بفكرة إنسانية." />
+  <title>هيومان | Human</title>
+  <style>
+    :root { color-scheme: dark; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: radial-gradient(ellipse at 50% 35%, #222c3c 0, #10131a 65%); color: #f5f6f8; }
+    main { width: min(700px, 90vw); padding: 4rem 1.5rem; text-align: center; }
+    .mark { width: 64px; height: 64px; margin: 0 auto 2rem; border: 1px solid #94a7c6; border-radius: 50%; display: grid; place-items: center; color: #b9c9e2; font-size: 1.5rem; }
+    h1 { margin: 0; font-size: clamp(3rem, 12vw, 6.5rem); letter-spacing: -.06em; }
+    p { color: #aeb7c6; font-size: clamp(1rem, 3vw, 1.2rem); line-height: 1.9; margin: 1.25rem auto 0; max-width: 34rem; }
+    .en { direction: ltr; display: inline-block; color: #d9e1ed; font-size: .95rem; margin-top: 2rem; letter-spacing: .18em; }
+    footer { position: fixed; bottom: 1.5rem; color: #667184; font-size: .8rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="mark" aria-hidden="true">H</div>
+    <h1>هيومان</h1>
+    <p>مساحة تبدأ بفكرة إنسانية.<br>الموقع قيد الإنشاء — نلتقي قريبًا.</p>
+    <span class="en">HUMAN</span>
+  </main>
+  <footer>© <span id="year"></span> Human</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
