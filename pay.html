@@ -19,6 +19,29 @@ a{color:inherit;text-decoration:none}button{font:inherit}.shell{width:min(900px,
 .reveal{opacity:0;transform:translateY(25px) scale(.985);transition:opacity .55s ease,transform .6s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0) scale(1)}.delay1{transition-delay:.07s}.delay2{transition-delay:.14s}
 @media(max-width:720px){.methods{grid-template-columns:1fr}.method{min-height:220px}.hero{padding:48px 0 26px}.footer{flex-direction:column}.shell{width:min(540px,calc(100% - 28px))}}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Preview refresh */
+body{background:radial-gradient(ellipse at 50% -12%,#8b25245c 0,transparent 42%),radial-gradient(ellipse at 100% 72%,#74370e35 0,transparent 30%),#0c0909}
+.shell{width:min(980px,calc(100% - 36px));padding-top:18px}
+.top{position:sticky;top:10px;z-index:10;padding:10px 13px;border:1px solid #ffffff17;border-radius:17px;background:#100d0de8;backdrop-filter:blur(18px);box-shadow:0 12px 34px #0004}
+.brand img{width:46px;height:46px}
+.hero{padding:74px 0 42px}
+.pay-mark{width:82px;height:82px;border-radius:25px;box-shadow:0 18px 48px #f0182730}
+.hero h1{letter-spacing:-.055em}
+.hero p{line-height:1.95}
+.methods{gap:17px;margin-top:24px}
+.method{min-height:270px;padding:24px;border-color:#ffffff20;background:linear-gradient(155deg,#261a19f2,#121010f5);box-shadow:0 16px 38px #0003}
+.method:hover{transform:translateY(-7px);border-color:#ff8a2590;box-shadow:0 24px 48px #0005}
+.method-icon{width:82px;height:64px;border-radius:17px}
+.method-type{font-weight:750;letter-spacing:.04em}
+.method h2{font-size:1.28rem}
+.method p{line-height:1.85}
+.action{min-height:46px}
+.action:focus-visible,.back:focus-visible,.language:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.note{margin-top:26px;padding:12px 15px;border:1px solid #ffffff12;border-radius:14px;background:#ffffff05}
+.footer{margin-top:60px}
+@media(max-width:720px){.shell{width:min(560px,calc(100% - 28px))}.top{top:6px}.hero{padding:54px 0 28px}.methods{gap:13px}.method{min-height:230px}.footer{margin-top:38px}}
+@media(prefers-reduced-motion:reduce){.method,.action,.back,.language{transition:none!important}}
 </style>
 </head>
 <body><div class="shell">
